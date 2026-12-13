@@ -5,6 +5,10 @@ layout: default
 <div class="container">
   <article class="page article-content">
 
+    <a href="{{ '/devlog/' | relative_url }}" class="back-link">
+      ← BACK TO WEEKLY UPDATES
+    </a>
+
     <div class="eyebrow">
       WEEKLY DEVELOPMENT JOURNAL
     </div>
@@ -25,9 +29,23 @@ layout: default
 
     <hr style="border: 1px solid #30243b; margin: 35px 0;">
 
-    <a href="{{ '/devlog/' | relative_url }}">
-      ← BACK TO WEEKLY UPDATES
-    </a>
+    <nav class="week-nav">
+      {% if page.previous %}
+        <a href="{{ page.previous.url | relative_url }}" class="week-nav-link prev">
+          <span class="week-nav-label">← PREVIOUS WEEK</span>
+          <span class="week-nav-title">{{ page.previous.title }}</span>
+        </a>
+      {% else %}
+        <span></span>
+      {% endif %}
+
+      {% if page.next %}
+        <a href="{{ page.next.url | relative_url }}" class="week-nav-link next">
+          <span class="week-nav-label">NEXT WEEK →</span>
+          <span class="week-nav-title">{{ page.next.title }}</span>
+        </a>
+      {% endif %}
+    </nav>
 
   </article>
 </div>

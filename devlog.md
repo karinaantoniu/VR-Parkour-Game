@@ -19,7 +19,8 @@ permalink: /devlog/
 
     <h2>Development Timeline</h2>
 
-    {% for post in site.posts %}
+    {% assign weeks = site.posts | reverse %}
+    {% for post in weeks %}
 
       <a href="{{ post.url | relative_url }}" class="post-card">
 
