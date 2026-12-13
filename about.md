@@ -20,36 +20,20 @@ permalink: /about/
     <p>
       My name is <strong>Karina Antoniu</strong>. I am a student at the
       <strong>National University of Science and Technology Politehnica Bucharest</strong>,
-      and I am currently spending an exchange semester at the
+      currently spending an exchange semester at the
       <strong>Technical University of Darmstadt (TU Darmstadt)</strong> in Germany.
-      This VR parkour game is the project I am building during that semester.
+      I am passionate about virtual and augmented reality, especially the way they
+      change how we move, interact and perceive space. Alongside VR/AR, I am deeply
+      interested in artificial intelligence in all its forms, from machine learning
+      to large language models (LLMs), and in the places where AI and immersive
+      technologies meet.
     </p>
 
-    <h2>My Interests</h2>
-
-    <div class="post-card">
-      <h3>Virtual &amp; Augmented Reality</h3>
-      <p>
-        I am fascinated by how VR and AR change the way we move, interact and
-        perceive space. What I enjoy most is designing interactions that feel
-        natural in the headset: locomotion that stays comfortable, hands-on
-        mechanics like folding paper, and worlds that respond to the player's
-        body rather than to buttons. This project is my way of exploring how far
-        an unusual idea, moving by folding the world like origami, can go.
-      </p>
-    </div>
-
-    <div class="post-card">
-      <h3>Artificial Intelligence</h3>
-      <p>
-        My other big interest is artificial intelligence in all its forms, from
-        machine learning and classic AI techniques to large language models (LLMs).
-        I am especially curious about how LLMs and AI tools can support the
-        creative and technical process, and about the point where AI and immersive
-        technologies meet: smarter virtual characters, adaptive experiences and
-        new ways of building interactive worlds.
-      </p>
-    </div>
+    <p>
+      I am building this VR parkour game to experience interaction in virtual reality
+      first-hand: to explore how movement, touch and the player's own body can shape
+      the way a virtual world is navigated and felt.
+    </p>
 
     <h2>The Concept</h2>
 
